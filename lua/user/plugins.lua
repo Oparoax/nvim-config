@@ -69,6 +69,29 @@ return require("lazy").setup({
   {
     "tpope/vim-unimpaired"
   },
+  
+  -- integration for lazyvim
+  {
+      "kdheepak/lazygit.nvim",
+    lazy = true,
+    cmd = {
+        "LazyGit",
+        "LazyGitConfig",
+        "LazyGitCurrentFile",
+        "LazyGitFilter",
+        "LazyGitFilterCurrentFile",
+    },
+    -- optional for floating window border decoration
+    dependencies = {
+        "nvim-lua/plenary.nvim",
+        "folke/which-key.nvim",
+    },
+    -- setting the keybinding for LazyGit with 'keys' is recommended in
+    -- order to load the plugin when the command is run for the first time
+    keys = {
+        { "<leader>lg", "<cmd>LazyGit<cr>", desc = "LazyGit" }
+    }
+   },
 
   -- Key binding helper
   {
@@ -81,7 +104,7 @@ return require("lazy").setup({
     dependencies = { 'nvim-tree/nvim-web-devicons' }
   },
 
-  -- Theme (load last after all functionality is configured)
+  -- Themes (load last after all functionality is configured)
   { 
     "catppuccin/nvim", 
     name = "catppuccin",
