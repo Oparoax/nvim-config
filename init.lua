@@ -35,6 +35,7 @@ require('user.keymaps')
 require('user.plugins')
 
 -- Set up plugins with dependencies
+require('user.lazygit')
 require('user.gitsigns')
 require('user.treesitter') -- Set up before LSP for better highlighting
 require('user.lsp')  -- Depends on language servers being available
