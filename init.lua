@@ -41,10 +41,10 @@ require('user.lsp')  -- Depends on language servers being available
 require('user.completion') -- Depends on LSP configuration
 require('user.telescope') -- Often integrates with LSP
 require('user.lazygit')
-require('user.gitsigns')
 require('user.neo-tree')
 -- Configure UI components last
 require('user.theme')
+require('user.gitsigns')
 require('user.statusline')
 
 -- Set yank onto clipboard
