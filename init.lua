@@ -6,6 +6,7 @@ vim.o.smartindent = true -- Automatically indent new lines
 vim.o.cursorline = true -- Highlight the current line
 vim.o.termguicolors = true -- Enable 24-bit RGB colors
 
+vim.cmd('filetype plugin indent on')
 vim.cmd('language en_GB.utf8')
 vim.opt.spelllang = 'en_gb'
 
@@ -35,13 +36,13 @@ require('user.keymaps')
 require('user.plugins')
 
 -- Set up plugins with dependencies
-require('user.lazygit')
-require('user.gitsigns')
 require('user.treesitter') -- Set up before LSP for better highlighting
 require('user.lsp')  -- Depends on language servers being available
 require('user.completion') -- Depends on LSP configuration
 require('user.telescope') -- Often integrates with LSP
-
+require('user.lazygit')
+require('user.gitsigns')
+require('user.neo-tree')
 -- Configure UI components last
 require('user.theme')
 require('user.statusline')

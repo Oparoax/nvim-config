@@ -70,7 +70,7 @@ return require("lazy").setup({
     "tpope/vim-unimpaired"
   },
   
-  -- integration for lazyvim
+  -- integration for lazygit 
   {
       "kdheepak/lazygit.nvim",
     lazy = true,
